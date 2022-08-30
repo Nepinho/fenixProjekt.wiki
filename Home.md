@@ -1,1 +1,12 @@
-Welcome to the fenixProjekt wiki!
+# Projeto Fênix
+> _Criação de um projeto que está sendo feito por 6 estudantes do curso técnico de informática integrado ao médio do Instituto Federal do Piauí - Campus Angical (IFPI)._
+
+#Equipe
+| Nome | Função | Email | Github |
+| --- | --- | --- | --- |
+| João Gabriel | Usuários | caang.2021119iinf17@aluno.ifpi.edu.br | @Nepinho |
+| Nicolly Bispo | Escopo | caang.2021119iinf27@aluno.ifpi.edu.br | @Nycbispo |
+| Mayran Gabriel | Instrução do problema | caang.2021119iinf24@aluno.ifpi.edu.br | @Mayranzin |
+| Pedro Lucas | Perspectiva do produto | pedrolucasazevedo868@gmail.com | @pedro_Lucas | 
+| Wagner | Instrução de posição do produto | | @Wagnss | 
+| Isnaianny |  |  | @isnaianny05 | 
