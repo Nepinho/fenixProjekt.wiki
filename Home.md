@@ -2,7 +2,7 @@
 > _Criação de um projeto que está sendo feito por 6 estudantes do curso técnico de informática integrado ao médio do Instituto Federal do Piauí - Campus Angical (IFPI)._
 
 # Equipe
-| Nome | Função | Email | Github |
+| Nome | Responsabilidade | Email | Github |
 | --- | --- | --- | --- |
 | João Gabriel | Usuários | caang.2021119iinf17@aluno.ifpi.edu.br | @Nepinho |
 | Nicolly Bispo | Escopo | caang.2021119iinf27@aluno.ifpi.edu.br | @Nycbispo |
