@@ -9,4 +9,4 @@
 | Mayran Gabriel | Instrução do problema | caang.2021119iinf24@aluno.ifpi.edu.br | @Mayranzin |
 | Pedro Lucas | Perspectiva do produto | pedrolucasazevedo868@gmail.com | @pedro_Lucas | 
 | Wagner | Instrução de posição do produto |caang.2021119iinf37@aluno.ifpi.edu.br | @Wagnss | 
-| Isnaianny | oportunidades de negócios | caang.2021119iinf13@aluno.ifpi.edu.br | @isnaianny05 | 
+| Isnaianny | Oportunidades de negócios | caang.2021119iinf13@aluno.ifpi.edu.br | @isnaianny05 | 
