@@ -16,13 +16,18 @@ O sistema irá oferecer uma maneira informatizada e eficiente de reduzir o tempo
 | E uma boa solução seria | o desenvolvimento de um site/aplicativo para a solicitação de avaliação de segunda chamada por parte dos alunos |
 
 # Oportunidade de Negócios
-o modo como o processo de 2° chamada é demorado, não se adequando a necessidade dos alunos.isso ocorre devido a burocracia nas etapas do processo em que os alunos precisam passar, para que seja aceito sua justificativa e confirmado sua prova.
+o modo como o processo de 2° chamada é demorado, não se adequando a necessidade dos alunos. Isso ocorre devido a burocracia nas etapas do processo em que os alunos precisam passar, para que seja aceito sua justificativa e confirmado sua prova.
 
 Nosso projeto visa solucionar esse problema por meio da redução do tempo da abertura do processo da prova de 2°chamada.
 
 
+# Instrução de posição do produto
 
-
-
-
+| Para | alunos e Professores do instituto federal do Piauí campus Angical. |
+| --- | --- |
+| que | necessitam desse aplicativo para reduzir o tempo para o processo de abertura da prova de segunda chamada do IFPI |
+|  o  | aplicativo do instituto federal do Piauí campus Angical e uma aplicação web segura 100% | 
+| que | Controla o dia e horário de cada prova de segunda chamada, mantendo também os professores cientes de todo processo das provas |
+|  diferente do  | Processo de baixar arquivo de documentação, para saber se pode ou não fazer a prova, esse app facilita e grátis, sem arquivo ou documento pessoais, mas claro, também seguro. |
+|  nosso produto |  e uma alternativa gratuita e funcional para problema existente.|
 
