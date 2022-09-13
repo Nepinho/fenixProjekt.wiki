@@ -15,7 +15,11 @@ O sistema irá oferecer uma maneira informatizada e eficiente de reduzir o tempo
 | Cujo impacto é | reprovação de alunos, falta de controle dos dados dos alunos |
 | E uma boa solução seria | o desenvolvimento de um site/aplicativo para a solicitação de avaliação de segunda chamada por parte dos alunos |
 
-# 
+# Oportunidade de Negócios
+o modo como o processo de 2° chamada é demorado, não se adequando a necessidade dos alunos.isso ocorre devido a burocracia nas etapas do processo em que os alunos precisam passar, para que seja aceito sua justificativa e confirmado sua prova.
+
+Nosso projeto visa solucionar esse problema por meio da redução do tempo da abertura do processo da prova de 2°chamada.
+
 
 
 
