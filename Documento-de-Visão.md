@@ -12,9 +12,7 @@ O sistema irá oferecer uma maneira informatizada e eficiente de reduzir o tempo
 | O problema afeta | a dificuldade no processo de abertura das avaliações de segunda chamada |
 | --- | --- |
 | Que afeta | os alunos, a coordenação e os professores |
-|---| ---|
 | Cujo impacto é | reprovação de alunos, falta de controle dos dados dos alunos |
-|--- | --- |
 | E uma boa solução seria | o desenvolvimento de um site/aplicativo para a solicitação de avaliação de segunda chamada por parte dos alunos |
 
 # 
