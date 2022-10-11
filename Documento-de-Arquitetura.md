@@ -1,3 +1,7 @@
+# Visualização dos casos de uso
+![image](https://user-images.githubusercontent.com/112481717/195069490-4fd5861a-ea76-431a-b886-45922659f5f7.png)
+
+
 # Atores de Casos de Uso
 
 | Ator | Descrição|
@@ -16,4 +20,8 @@
 | Visualizar justificativa do aluno | Acessar a justificativa de um determinado aluno | 
 | Notificar o corpo discente | mandar e-mails para os alunos sobre a realização do projeto | 
 | Registrar mensagem | registrar mensagem para o aluno | 
-| Manter aluno | Criar, alterar ou excluir um aluno | 
+| Manter aluno | Criar, alterar ou excluir um aluno |
+
+# Visão Lógica - Diagrama de classe
+![image](https://user-images.githubusercontent.com/112481717/195067899-e13675ce-9869-408e-b956-9cc75d381976.png)
+### # 
