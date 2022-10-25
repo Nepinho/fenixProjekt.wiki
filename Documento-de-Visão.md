@@ -68,7 +68,7 @@ O software fará parte do Q-Acadêmico de seu respectivo campus.
 
 # 4 - Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema irá oferecer uma maneira informatizada e eficiente de reduzir o tempo para o processo de abertura da prova de 2° chamada utilizando um aplicativo. O aluno irá colocar suas informações e o motivo da falta e assim que o processo for aceito pela coordenação  o aluno  receberá  um e-mail com a validação do processo, o professor também   receberá  um e-mail com informações sobre quem irá fazer a prova de segunda chamada, e assim visando diminuir o processo de segunda chamada.
+O sistema irá oferecer uma maneira informatizada e eficiente de reduzir o tempo para o processo de abertura da prova de 2° chamada utilizando um software . O aluno irá anexar suas informações e assim que o processo for aceito pela coordenação  o aluno  receberá  um e-mail com a validação do processo, o professor também   receberá  um e-mail com informações sobre quem irá fazer a prova de segunda chamada, e assim visando diminuir o processo de segunda chamada.
 
 ## 4.2 - Resumo das capacidades
 
