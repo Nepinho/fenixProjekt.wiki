@@ -1,6 +1,5 @@
 # Visualização dos casos de uso
-![image](https://user-images.githubusercontent.com/112481717/195069490-4fd5861a-ea76-431a-b886-45922659f5f7.png)
-
+![Diagrama sem nome](https://user-images.githubusercontent.com/112479444/197753764-a50d19bc-04b3-4041-a24d-e08b11b94f7f.jpg)
 
 # Atores de Casos de Uso
 
