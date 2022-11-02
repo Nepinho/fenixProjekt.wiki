@@ -1,8 +1,15 @@
-# Escopo 
+# 1 - Introdução
+## 1.1 Propósito
+ Este documento tem como finalidade organizar os dados e promover a prova de segunda chamada dos alunos do Instituto Federal do Piauí, campus Angical.
+
+## 1.2 Escopo 
 Este projeto tem como finalidade facilitar o procedimento de abertura do processo de realização da prova de 2ª chamada dos alunos do Instituto Federal - campus Angical.
  Aos alunos uma solução em software para efetivar a solicitação da prova de 2ª chamada dispensando a ida do aluno à instituição sendo que deve possuir como característica fundamental a segurança em relação aos dados cadastrados.
 
-O software, a ser implementado, deve sempre estar funcionando plenamente visando a rápida resolução do impasse.  
+O software, a ser implementado, deve conter os dados dos alunos e as informações acerca da prova que mantém os professores indicados. 
+
+## 1.3 Visão Geral
+Este documento descreve os detalhes do sistema acadêmico do Instituto Federal do Piauí - Campus Angical a ser desenvolvido, especificando os problemas da criação da solução em questão. O documento é definido da seguinte forma: primeiramente, descrevemos o problema que motivou a chegar na solução, depois descrevemos os requisitos para solucionar o problema e, por fim, todos os recursos apresentados.
 
 # 2 - Posição
 ## 2.1 - Oportunidade de Negócios
