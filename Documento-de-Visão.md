@@ -82,9 +82,9 @@ O sistema irá oferecer uma maneira informatizada e eficiente de reduzir o tempo
 # 5 - Recursos do produto
 ## 5.1 Manter aluno, professor e controle acadêmico
 
-O sistema vai manter o cadastro dos alunos, professore e coordenação.
+O sistema vai manter o cadastro dos alunos, professores e coordenação.
 
-## 5.2 Manter o controle do andamento do andamento do processo
+## 5.2 Manter o controle do andamento do processo
 
 O sistema deverá enviar notificações para o aluno acerca do andamento do processo.
 
