@@ -79,3 +79,21 @@ O sistema irá oferecer uma maneira informatizada e eficiente de reduzir o tempo
 
 ## 4.2 - Resumo das capacidades
 
+# 5 - Recursos do produto
+## 5.1 Manter aluno, professor e controle acadêmico
+
+O sistema vai manter o cadastro dos alunos, professore e coordenação.
+
+## 5.2 Manter o controle do andamento do andamento do processo
+
+O sistema deverá enviar notificações para o aluno acerca do andamento do processo.
+
+## 5.3 Notificar o aluno e professor
+
+Outra funcionalidade do sistema é notificar o aluno e o professor sobre a validação do processo de segunda chamada.
+
+## 5.4 Notas do sistema
+
+O sistema irá armazenar as notas das avaliações de segunda chamada.
+
+
